@@ -1,0 +1,6 @@
+if SHIELD_TACO820919
+
+config ZMK_KEYBOARD_NAME
+    default "TACO3 test"
+
+endif # SHIELD_TACO820919
